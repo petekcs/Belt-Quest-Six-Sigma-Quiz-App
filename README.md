@@ -6,13 +6,23 @@ Four belts, a scoreboard, challenge codes, a day streak and two Android home scr
 
 **[See all features and how to add the widgets](FEATURES.md)**
 
+## Download for Android
+
+**[⬇ Download BeltQuest.apk](https://github.com/petekcs/belt-quest/releases/latest/download/BeltQuest.apk)** (Android 10 or newer)
+
+1. Open the link on your phone and download the file.
+2. Open it, and when Android asks, allow your browser to install apps.
+3. Tap **Install**.
+
+This is a direct download, not from an app store, so Android may warn you about it.
+
 ## Screenshots
 
 <img src="docs/01-belts.png" width="240" alt="Belt menu"> <img src="docs/02-question.png" width="240" alt="A question with its answer"> <img src="docs/03-score.png" width="240" alt="Score screen"> <img src="docs/04-widget.png" width="240" alt="Streak and question of the day widgets">
 
-## Android app
+## Build the Android app
 
-Android 10 or newer. With Android Studio installed:
+With Android Studio installed:
 
 ```bash
 cd android
